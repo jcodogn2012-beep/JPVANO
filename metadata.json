@@ -1,0 +1,8 @@
+
+{
+  "name": "JPvano SaaS",
+  "description": "A high-end scheduling SaaS platform for clinics featuring multi-tenant Stripe Billing and Stripe Connect integration for real-time financial synchronization and automated payouts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
